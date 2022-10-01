@@ -69,8 +69,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.test
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
@@ -107,7 +105,6 @@ dist
 # dependencies
 /node_modules
 /.pnp
-/.vscode
 .pnp.js
 
 # testing
@@ -118,7 +115,6 @@ dist
 
 # misc
 .DS_Store
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -141,7 +137,6 @@ yarn-error.log*
 
 # misc
 .DS_Store
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -149,3 +144,4 @@ yarn-error.log*
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+config.bat
